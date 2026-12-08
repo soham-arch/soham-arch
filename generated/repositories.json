@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T07:15:07.331Z",
+  "updated_at": "2026-12-08T01:38:03.690Z",
   "username": "soham-arch",
-  "total_public": 11,
+  "total_public": 12,
   "featured": [
     {
       "name": "AntLoad",
@@ -53,6 +53,22 @@
     }
   ],
   "recent": [
+    {
+      "name": "Agent-Office-",
+      "full_name": "soham-arch/Agent-Office-",
+      "html_url": "https://github.com/soham-arch/Agent-Office-",
+      "description": "No repository description provided.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-07T17:18:55Z",
+      "updated_at": "2026-12-07T16:57:58Z",
+      "created_at": "2026-12-07T16:53:27Z",
+      "default_branch": "main"
+    },
     {
       "name": "GIT_DEV_DAYS",
       "full_name": "soham-arch/GIT_DEV_DAYS",
@@ -151,6 +167,22 @@
     }
   ],
   "all": [
+    {
+      "name": "Agent-Office-",
+      "full_name": "soham-arch/Agent-Office-",
+      "html_url": "https://github.com/soham-arch/Agent-Office-",
+      "description": "No repository description provided.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-07T17:18:55Z",
+      "updated_at": "2026-12-07T16:57:58Z",
+      "created_at": "2026-12-07T16:53:27Z",
+      "default_branch": "main"
+    },
     {
       "name": "GIT_DEV_DAYS",
       "full_name": "soham-arch/GIT_DEV_DAYS",
